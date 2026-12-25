@@ -3,8 +3,10 @@ Run from the project folder with python -m pytest test_unit.py -v --noconftest
 """
 
 from itertools import count
+
 import pytest
 from fastapi import HTTPException
+
 import main
 from schemas import ProductRequest, ProductResponse
 
