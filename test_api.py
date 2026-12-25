@@ -1,6 +1,8 @@
 from itertools import count
+
 import pytest
 from fastapi.testclient import TestClient
+
 import main
 
 # Use this client to send requests to the FastAPI app.

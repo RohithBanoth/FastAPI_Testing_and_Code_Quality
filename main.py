@@ -1,5 +1,7 @@
 from itertools import count
+
 from fastapi import FastAPI, HTTPException
+
 from schemas import ProductRequest, ProductResponse
 
 app = FastAPI(title="Product CRUD API")
